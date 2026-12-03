@@ -1,0 +1,1 @@
+{"description":"HR employee data synchronization service with validation, change data capture diffing, a file-backed JSON store, and a REST API. Plain JavaScript, Node.js standard library only.","engines":{"node":">=20"},"license":"MIT","main":"src/server.js","name":"peoplesync","scripts":{"start":"node src/server.js","test":"node --test"},"type":"module","version":"1.0.0"}
